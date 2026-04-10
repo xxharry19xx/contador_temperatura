@@ -1,0 +1,5 @@
+{
+    "java.gradle.buildServer.enabled": "off",
+    "editor.formatOnSave": true,
+    "dart.enableSdkFormatter": false
+}
